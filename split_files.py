@@ -40,7 +40,7 @@ for file_path in BASE_DIR.glob("*.pdf"):
         customer_name = parts[2]
         provider_name = parts[3]
         amount = parts[4]
-        date = parts[5]
+        date = parts[5][:7]
 
         # 创建三级目录
         target_dir = BASE_DIR / customer_name / provider_name / date
